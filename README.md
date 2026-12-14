@@ -16,7 +16,7 @@ The attacker initiates an SSH brute-force attack using `hydra` to guess valid cr
 
 **Detection:** Wazuh identifies the pattern of repeated failed logins within a short timeframe. The alert severity is automatically elevated to **Level 10**, indicating a high-confidence automated attack rather than human error.
 
-![Brute Force Alert](02_detection_bruteforce_pattern.png)
+![Brute Force Alert](02_detection_wazuh_high_severity_alert.png)
 
 ---
 
